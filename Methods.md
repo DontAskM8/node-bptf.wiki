@@ -1,6 +1,3 @@
-# node-bptf
-
-## Methods
 ### getApiKey(accessToken, callback)  
 * Used to get api key using access token.
 * `accessToken` - Your bptf's access token. (MUST be in string)
