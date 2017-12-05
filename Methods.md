@@ -32,7 +32,7 @@
 	* `err` - Error if error occured, null if success
 
 ### createBuyListingByName(listing, callback)
-* Similar to [createBuyListing](https://github.com/xLeeJYx/node-bptf/wiki/Methods#createBuyListing) but uses `market_hash_name`
+* Similar to [createBuyListing](https://github.com/xLeeJYx/node-bptf/wiki/Methods#createbuylistinglisting-callback) but uses `market_hash_name`
 * `listing` - An object that contains the details of the item
 	* `item` - Name of the item (market_hash_name) ***Required**
 	* `craftable` - `Craftable` or `Non-Craftable` ONLY ***Defaults to Craftable if not set**
@@ -40,3 +40,8 @@
 		* `keys` - Amount in keys ***0 if not set**
 		* `metals` - Amount in Refined ***0 if not set**
 	* `details` - What you want to say in the listing ***Optional**
+
+### deleteListings(ids, callback)
+* Delete an array of listings on bptf
+* `ids` - An array of ids ([can be get from here](https://backpack.tf/api/classifieds/listings/v1?token=))
+* `callback`
