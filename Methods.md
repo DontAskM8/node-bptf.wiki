@@ -18,3 +18,19 @@
 * `callback` - Error and succeed
 	* `err` - Error if error occured, null if none
 	* `respond` - Null if error
+
+### createBuyListing(item, callback)
+* Used to create a buy listing on bptf.
+* `item` - An object that contains the details of the item
+	* `item` - Name of the item (based on backpack.tf) ***Required**
+	* `quality` - Quality name (Case sensitive) or quality number ***Defaults to Unique if not set**
+	* `craftable` - `Craftable` or `Non-Craftable` ONLY ***Defaults to Craftable if not set**
+	* `price` - The price of the item
+		* `keys` - Amount of keys ***0 if not set**
+		* `metals` - Amount in Refined ***0 if not set**
+* `callback` - Error and succeed
+	* `err` - Error if error occured, null if success
+
+### createBuyListingByName(item, callback)
+* Similar to [createBuyListing](https://github.com/xLeeJYx/node-bptf/wiki/Methods#createBuyListing) but uses `market_hash_name`
+* `item`
