@@ -44,4 +44,12 @@
 ### deleteListings(ids, callback)
 * Delete an array of listings on bptf
 * `ids` - An array of ids ([can be get from here](https://backpack.tf/api/classifieds/listings/v1?token=))
-* `callback`
+* `callback` - Error or success
+	* `err` - An array or error for the items you tried to delete
+	* `response` - Amount of listings you've deleted
+
+### deleteAllListings(callback)
+* Deletes all your listings on bptf
+* `callback` - Error or success
+	* `err` - Error message (if have)
+	* `response` - Amount of listings you've deleted
